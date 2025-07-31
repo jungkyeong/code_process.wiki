@@ -1,6 +1,6 @@
 # 메모
 
-### JSON Library SO 파일 
+### JSON Library SO 파일 설치
  2017  git clone https://github.com/open-source-parsers/jsoncpp.git
  2018  ls
  2019  cd jsoncpp

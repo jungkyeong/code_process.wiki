@@ -1,4 +1,7 @@
 # 버전 관리
+
+version_003: define, debug print 추가
+
 version_004: hex, string 변환 관리, 비밀번호 입력, json so 파일
 
 version_005: config 파일 관리

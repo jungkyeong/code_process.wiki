@@ -22,4 +22,16 @@ version_005: config 파일 관리
  2026  mkdir -p /mnt/f/KMS/util_project/code_process/lib/jsoncpp/include
  2027  cp build/src/lib_json/libjsoncpp.so /mnt/f/KMS/util_project/code_process/lib/jsoncpp/lib/
 
+### 시간 측정 테스트
+
+> #include <chrono> // time check
+
+> auto start = std::chrono::high_resolution_clock::now(); // time check start
+
+> auto end = std::chrono::high_resolution_clock::now(); // time check end
+
+> auto duration = std::chrono::duration_cast<std::chrono::microseconds>(end - start);
+
+> std::cout << "실행 시간: " << duration.count() / 1000.0 << " 밀리초" << std::endl; // time check print
+
 

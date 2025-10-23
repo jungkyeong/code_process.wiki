@@ -24,7 +24,7 @@ version_005: config 파일 관리
 
 ### 시간 측정 테스트
 
-> #include <chrono> // time check
+> #include <chrono>   // time check
 
 > auto start = std::chrono::high_resolution_clock::now(); // time check start
 
